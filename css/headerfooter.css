@@ -1,0 +1,73 @@
+.logoimg {
+    max-width: 100%;
+}
+
+
+
+.navbar {
+
+    height: 80px;
+}
+
+
+.home,
+.about,
+.service {
+    margin-right: 15px;
+}
+
+.home,
+.about,
+.service,
+.contact {
+    text-decoration: none;
+    color: #795E53 !important;
+    padding: 15px 20px;
+    position: relative;
+    display: block;
+    transition: all 0.3s ease;
+}
+
+.home::after,
+.about::after,
+.service::after,
+.contact::after {
+    content: "";
+    position: absolute;
+    left: 50%;
+    bottom: 0;
+    width: 0;
+    height: 5px;
+    border-radius: 10px;
+    background-color: #C29066;
+    transition: all 0.3s ease;
+}
+
+.home.active::after,
+.home.active1::after,
+.home.active2::after,
+.home.active3::after {
+    width: 100%;
+    left: 0;
+}
+
+.home:hover::after,
+.about:hover::after,
+.service:hover::after,
+.contact:hover::after {
+    width: 100%;
+    left: 0;
+}
+
+.dropdown-toggle::after {
+    border: 0px solid white !important;
+    /* border-right: 10px solid white !important; */
+}
+
+@media screen and (max-width:992px) {
+    .navbar .container {
+        background-color: #fff;
+        max-width: 100% !important;
+
+    }
+}

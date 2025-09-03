@@ -1,0 +1,127 @@
+@font-face {
+    font-family: lynkcofont;
+    src: url(../Fonts/LynkcoType-Regular.ttf);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: lynkcofont;
+}
+
+.bannersec {
+    margin-top: 80px;
+}
+
+.bannertext {
+    font-weight: bold;
+    font-size: 50px;
+}
+
+.rowsec,
+.boxtext1 {
+    width: 90% !important;
+    text-align: left;
+
+}
+
+.pointerimg1 {
+    width: 10px !important;
+    height: 10px !important;
+    margin-top: 8px;
+    margin-right: 10px;
+
+}
+
+.bannertextsec {
+    position: absolute;
+    width: 100%;
+    margin: auto;
+    text-align: center;
+    padding: 20px 0px;
+    color: #fff;
+
+    /* opacity: 0.5;
+    background-image: linear-gradient(to right, #E4E4E3, #927C52, #eeeeee); */
+}
+
+.bannersec {
+    align-items: center;
+    justify-content: center;
+    display: flex;
+}
+
+
+.boxtext {
+    align-items: left;
+    justify-content: left;
+    display: flex;
+}
+
+
+
+.pointerimg {
+    max-width: 17px;
+    max-height: 17px;
+    margin-right: 10px;
+    margin-top: 4px;
+}
+
+.boxhead {
+
+    background-color: #C29066;
+    border-left: 10px solid #795E53;
+    color: #fff;
+    font-weight: bold;
+    padding: 10px 10px;
+    font-size: 20px;
+}
+
+.boxtext p,
+.audittext {
+    font: 18px;
+}
+
+.box1 {
+    margin-left: 25px;
+}
+
+
+@media screen and (min-width:993px) and (max-width:1099.9px) {
+    .bannertext {
+        font-weight: bold;
+        font-size: 40px;
+    }
+}
+
+@media screen and (min-width:768px) and (max-width:992px) {
+    .bannertext {
+        font-weight: bold;
+        font-size: 30px !important;
+    }
+}
+
+@media screen and (max-width:767px) {
+    .bannertext {
+        font-weight: bold;
+        font-size: 20px !important;
+        margin-top: 3px !important;
+    }
+
+    .boxtext p {
+        width: 100% !important;
+    }
+}
+
+@media screen and (max-width:400px) {
+    .bannertext {
+        font-weight: bold;
+        font-size: 15px !important;
+        margin-top: 3px !important;
+    }
+
+    .bannertext {
+        margin-top: 6px !important;
+    }
+}
